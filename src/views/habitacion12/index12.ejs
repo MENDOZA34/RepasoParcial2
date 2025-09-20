@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Index (habitacion12)</title>
+  <link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+  <h1>Listado de Carros</h1>
+
+  <p><a href="/habitacion12/create">Crear nuevo carro</a></p>
+
+  <ul>
+    <% carros.forEach(carro => { %>
+      <li>
+        <a href="/habitacion12/<%= carro.id %>">
+          ID: <%= carro.id %> — Marca: <%= carro.marca %>
+        </a>
+      </li>
+    <% }) %>
+  </ul>
+  <a href="/"> Volver al inicio</a>
+</body>
+</html>

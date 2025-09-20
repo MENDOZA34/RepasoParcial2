@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #13bfa2;
+}
+
+h1 {
+  color: #333;
+}
+
+nav a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #ca0a0a;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 6px 0;
+}
+
+label {
+  display: block;
+  margin: 8px 0 4px;
+}
+
+input, button {
+  padding: 8px;
+  margin-top: 6px;
+}
+
+button {
+  background-color: #cab40a;
+  color: rgb(83, 12, 226);
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #980874;
+}
